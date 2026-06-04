@@ -1,0 +1,9 @@
+{
+  "name": "jarh-platform-backend",
+  "env": {
+    "NODE_ENV": "production"
+  },
+  "buildCommand": "npm install",
+  "startCommand": "node index.js",
+  "healthCheckPath": "/api/books"
+}
