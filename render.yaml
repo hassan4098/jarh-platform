@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: jarh-platform-api
+    env: node
+    region: oregon
+    buildCommand: cd backend && npm install
+    startCommand: cd backend && node index.js
+    plan: free
+    healthCheckPath: /api/books
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: JWT_SECRET
+        value: jarh-platform-secret-2026
